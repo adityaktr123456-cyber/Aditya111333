@@ -1,4 +1,4 @@
 my first repository
 <br>
 my name is aditya soni.<br>
-IIT Kanpur.
+IIT Kanpurjnjk
